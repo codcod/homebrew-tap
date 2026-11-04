@@ -5,20 +5,20 @@
 class Pickle < Formula
   desc "Ticket-based, board-driven feature flow as a CLI"
   homepage "https://github.com/codcod/pickle"
-  version "1.4.2"
+  version "1.4.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/codcod/pickle/releases/download/v1.4.2/pickle_1.4.2_darwin_amd64.tar.gz"
-      sha256 "40510c15097ae96d69591f9a60a18ef33818cf8a195420c0644d751669b0924a"
+      url "https://github.com/codcod/pickle/releases/download/v1.4.3/pickle_1.4.3_darwin_amd64.tar.gz"
+      sha256 "d22b377cb189e9a4a69e63d25943a01dd247cfc6fac95b1e849e32b2d336cc35"
 
       define_method(:install) do
         bin.install "pickle"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/codcod/pickle/releases/download/v1.4.2/pickle_1.4.2_darwin_arm64.tar.gz"
-      sha256 "4cae1b4c105deae32e9216dc3e84ee34d8a54a1279429cb30363c65ebea5741e"
+      url "https://github.com/codcod/pickle/releases/download/v1.4.3/pickle_1.4.3_darwin_arm64.tar.gz"
+      sha256 "cf957e0f0f163c44c0e619622a2f5588530e694f8a402ed05573ad30e1c1aadf"
 
       define_method(:install) do
         bin.install "pickle"
@@ -28,15 +28,15 @@ class Pickle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codcod/pickle/releases/download/v1.4.2/pickle_1.4.2_linux_amd64.tar.gz"
-      sha256 "80bcfeb124bdbfef639dfd4bfa125fe1a2f5a7450ba325b882758cc93f408bf3"
+      url "https://github.com/codcod/pickle/releases/download/v1.4.3/pickle_1.4.3_linux_amd64.tar.gz"
+      sha256 "7dad0a53297a5e4b5e0962b275031545d923a433318624913610cb002ef2a534"
       define_method(:install) do
         bin.install "pickle"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codcod/pickle/releases/download/v1.4.2/pickle_1.4.2_linux_arm64.tar.gz"
-      sha256 "aad2f7a266dee5ac5ee2f2701ea4b7a545d7489e5553e6b6d35bff747c769740"
+      url "https://github.com/codcod/pickle/releases/download/v1.4.3/pickle_1.4.3_linux_arm64.tar.gz"
+      sha256 "ba660a17f6f6f56040d98be04793b6d8ce603493861a871b4d517c911557fd4a"
       define_method(:install) do
         bin.install "pickle"
       end
