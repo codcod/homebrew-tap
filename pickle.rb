@@ -5,12 +5,12 @@
 class Pickle < Formula
   desc "Ticket-based, board-driven feature flow as a CLI"
   homepage "https://github.com/codcod/pickle"
-  version "1.6.2"
+  version "1.6.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/codcod/pickle/releases/download/v1.6.2/pickle_1.6.2_darwin_amd64.tar.gz"
-      sha256 "aefe1ccaea61686295a2db8b43ec9a7a0881fd823a3d1f8cb564549830fbb3ae"
+      url "https://github.com/codcod/pickle/releases/download/v1.6.3/pickle_1.6.3_darwin_amd64.tar.gz"
+      sha256 "1df9ad17de859a7a92a5ca383c445c46fe2af5a5cba3afe06caf2b28360db4f4"
 
       define_method(:install) do
         bin.install "pickle"
@@ -18,8 +18,8 @@ class Pickle < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/codcod/pickle/releases/download/v1.6.2/pickle_1.6.2_darwin_arm64.tar.gz"
-      sha256 "467e5d7e6d05d36edcce421d443dd5f1f915c5743179e591bef9ae43ebc3728d"
+      url "https://github.com/codcod/pickle/releases/download/v1.6.3/pickle_1.6.3_darwin_arm64.tar.gz"
+      sha256 "b350969bfc9588052a458de08bba1c904fe4b679e0d89f433a0d4b954cf83202"
 
       define_method(:install) do
         bin.install "pickle"
@@ -30,16 +30,16 @@ class Pickle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codcod/pickle/releases/download/v1.6.2/pickle_1.6.2_linux_amd64.tar.gz"
-      sha256 "89b2992197f2c7d25b896eb5acf9f8bb04fed6095cd526123386b4ce1fa751eb"
+      url "https://github.com/codcod/pickle/releases/download/v1.6.3/pickle_1.6.3_linux_amd64.tar.gz"
+      sha256 "dff5cb535d2e0abf4f19697b3c348e60c41f2bb907d96fc89ef845c8f7a7c0ce"
       define_method(:install) do
         bin.install "pickle"
         generate_completions_from_executable(bin/"pickle", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codcod/pickle/releases/download/v1.6.2/pickle_1.6.2_linux_arm64.tar.gz"
-      sha256 "b23cfc641d2af6dd7965e53b2ca6adc4228d3691f5bc1a144962a2570a0911c5"
+      url "https://github.com/codcod/pickle/releases/download/v1.6.3/pickle_1.6.3_linux_arm64.tar.gz"
+      sha256 "07507fe5307f9805eff8465b7d79e4e077b19cb488ddfdc7312a72a12bd7206e"
       define_method(:install) do
         bin.install "pickle"
         generate_completions_from_executable(bin/"pickle", "completion")
