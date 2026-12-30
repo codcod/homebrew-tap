@@ -5,23 +5,23 @@
 class Snowball < Formula
   desc "Render AsciiDoc books to PDF/EPUB via the native asciidoctor toolchain"
   homepage "https://github.com/codcod/snowball"
-  version "0.4.3"
+  version "0.4.4"
 
   depends_on "node"
   depends_on "ruby"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/codcod/snowball/releases/download/v0.4.3/snowball_0.4.3_darwin_amd64.tar.gz"
-      sha256 "f54f4d734e8b73c7e7d4935bf84b7ac0e83da185a8a40b112e3f903c3cd7d026"
+      url "https://github.com/codcod/snowball/releases/download/v0.4.4/snowball_0.4.4_darwin_amd64.tar.gz"
+      sha256 "cb5e1c0cf1d803f8e21de5a0c9bfdb08184b07431fc422d335c914c27edb26c7"
 
       define_method(:install) do
         bin.install "snowball"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/codcod/snowball/releases/download/v0.4.3/snowball_0.4.3_darwin_arm64.tar.gz"
-      sha256 "2b8ac9552e6668b19d7636199314edd9b4babafa3b4a5b24bf61bdf8ebbbdcf7"
+      url "https://github.com/codcod/snowball/releases/download/v0.4.4/snowball_0.4.4_darwin_arm64.tar.gz"
+      sha256 "c57bba427f37a0ec1d6f79258ff7182f014d4fb41e4ca8d89db8d697c4409d22"
 
       define_method(:install) do
         bin.install "snowball"
@@ -31,15 +31,15 @@ class Snowball < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codcod/snowball/releases/download/v0.4.3/snowball_0.4.3_linux_amd64.tar.gz"
-      sha256 "c1da50592dd517486161c6cf3557186e01b1381b82dcb1ec6003fb6811c66013"
+      url "https://github.com/codcod/snowball/releases/download/v0.4.4/snowball_0.4.4_linux_amd64.tar.gz"
+      sha256 "d996a93d66891449d8fb61e14a5f6da84b5ddfa44aeb71cb39bd53165c664446"
       define_method(:install) do
         bin.install "snowball"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codcod/snowball/releases/download/v0.4.3/snowball_0.4.3_linux_arm64.tar.gz"
-      sha256 "8b0df08324fb648077beddc01e4a5ed52a0f5877897ea7730844e35a1ff022fb"
+      url "https://github.com/codcod/snowball/releases/download/v0.4.4/snowball_0.4.4_linux_arm64.tar.gz"
+      sha256 "aa1765f96f9810f7a58ca42065fce9fc8e790217a9180156aba4211628c66029"
       define_method(:install) do
         bin.install "snowball"
       end
